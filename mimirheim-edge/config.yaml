@@ -1,4 +1,6 @@
 name: Mimirheim (Edge)
+# In the mimirheim repository this is the placeholder "edge". A workflow fills in the
+# version of the last edge build when it copies this file to hassio-apps.
 version: edge-202612311936
 slug: mimirheim-edge
 description: >-
